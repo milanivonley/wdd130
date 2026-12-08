@@ -1,16 +1,14 @@
 :root {
     --primary-color: #164B38;
-    /* Deep jungle green */
     --secondary-color: #D9B382;
-    /* Warm sand */
     --accent1-color: #1B4965;
-    /* Deep river blue */
     --accent2-color: #F4F1DE;
-    /* Soft cream */
 
     --heading-font: Georgia, "Times New Roman", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
+
+/* global reset */
 
 * {
     margin: 0;
@@ -18,11 +16,15 @@
     box-sizing: border-box;
 }
 
+/* body styling */
+
 body {
     font-family: var(--body-font);
     color: var(--accent1-color);
     background-color: var(--accent2-color);
 }
+
+/* header, main & footer widht */
 
 header,
 main,
@@ -30,6 +32,8 @@ footer {
     width: 840px;
     margin: 0 auto;
 }
+
+/* header & logo */
 
 header {
     display: grid;
@@ -44,6 +48,8 @@ header img {
     width: 100px;
     height: auto;
 }
+
+/* nav menu */
 
 nav {
     display: flex;
@@ -64,6 +70,8 @@ nav a:hover {
     color: var(--secondary-color);
 }
 
+/* heading and general contents */
+
 h1,
 h2 {
     font-family: var(--heading-font);
@@ -81,6 +89,8 @@ section h2 {
     text-align: center;
     margin-bottom: 16px;
 }
+
+/* about us page - hero */
 
 .hero {
     position: relative;
@@ -127,6 +137,8 @@ section h2 {
     box-shadow: 0 0 8px gray;
 }
 
+/* about us page - history */
+
 .history {
     display: grid;
 
@@ -165,6 +177,8 @@ section h2 {
     object-fit: cover;
 }
 
+/* about us page - adventures part */
+
 .adventures {
     margin: 15px;
 
@@ -180,6 +194,8 @@ section h2 {
 
     margin-bottom: 20px;
 }
+
+/* about us page - gallery */
 
 .adventure-gallery {
     display: grid;
@@ -211,6 +227,8 @@ section h2 {
     color: var(--accent1-color);
 }
 
+/* footer */
+
 footer {
     background-color: var(--primary-color);
     color: var(--accent2-color);
@@ -224,6 +242,8 @@ footer p {
     margin: 0;
     padding: 8px;
 }
+
+/* footer - social media links */
 
 .socialmedia {
     display: flex;
@@ -239,6 +259,8 @@ footer p {
     height: 30px;
 }
 
+/* contact us page - comp information */
+
 .company-info {
     text-align: center;
     margin: 20px auto;
@@ -253,6 +275,8 @@ footer p {
     line-height: 1.5;
 }
 
+/* contact us page - contact container */
+
 .contact-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -261,6 +285,8 @@ footer p {
     padding: 10px;
     align-items: center;
 }
+
+/* contact us page - map */
 
 .company-map {
     width: 100%;
@@ -273,13 +299,17 @@ footer p {
     border: none;
 }
 
+/* contact us page - form */
+
 .contact-form {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-.form-item {
+/
+/* contact us page - inputs */
+/ .form-item {
     display: grid;
     grid-template-columns: 100px 1fr;
     align-items: center;
@@ -295,6 +325,8 @@ footer p {
     border-radius: 4px;
     box-sizing: border-box;
 }
+
+/* contact us page - message purpose options */
 
 .message-purpose {
     display: flex;
@@ -320,6 +352,8 @@ footer p {
     margin: 0;
 }
 
+/* contact us page - message field */
+
 .message-field {
     align-items: start;
 }
@@ -328,6 +362,8 @@ footer p {
     height: 100px;
     resize: vertical;
 }
+
+/* contact us page - newsletter checkbox */
 
 .newsletter {
     display: flex;
@@ -338,6 +374,8 @@ footer p {
 .newsletter input {
     width: auto;
 }
+
+/* contact us page - form */
 
 .contact-form button {
     padding: 12px;
@@ -353,6 +391,8 @@ footer p {
     background-color: #bca5e8;
 }
 
+/* contact us page - employee section */
+
 .employee-section {
     margin: 20px 10px;
     padding: 15px;
@@ -363,6 +403,8 @@ footer p {
 .employee-section h2 {
     margin-bottom: 15px;
 }
+
+/* contact us page - employee profile */
 
 .employee-profiles {
     display: flex;
@@ -386,6 +428,8 @@ footer p {
     line-height: 1.5;
     font-weight: bold;
 }
+
+/* contact us - mobile layout */
 
 @media screen and (max-width: 650px) {
 
@@ -412,4 +456,225 @@ footer p {
         gap: 5px;
     }
 
+}
+
+/* home page */
+
+.home-hero {
+    position: relative;
+    width: 100%;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 30%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(22, 75, 56, 0.8);
+    color: white;
+    padding: 20px 0;
+}
+
+/* newsletter */
+
+.newsletter {
+    background-color: #F4F1DE;
+    padding: 25px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.newsletter input {
+    padding: 10px;
+}
+
+.newsletter button {
+    background-color: #164B38;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* call to action */
+
+.home-cta {
+    background-color: #D9B382;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.home-cta a {
+    display: inline-block;
+    background-color: #164B38;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+}
+
+.home-cta a:hover {
+    background-color: #1B4965;
+}
+
+/* home grid */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.home-grid h2 {
+    color: #164B38;
+}
+
+.home-grid p {
+    line-height: 1.5;
+}
+
+/* mobile layout */
+
+@media screen and (max-width: 600px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero h1 {
+        font-size: 20px;
+    }
+}
+
+.sociallinks img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* trips page */
+
+.trips-intro {
+    text-align: center;
+    margin: 20px;
+    line-height: 1.5;
+}
+
+/* contact call */
+
+.trips-cta {
+    background-color: #D9B382;
+    text-align: center;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.trips-cta a {
+    display: inline-block;
+    background-color: #164B38;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+}
+
+.trips-cta a:hover {
+    background-color: #1B4965;
+}
+
+/* trip cards */
+
+.trip-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.trip-card {
+    background-color: #F4F1DE;
+    padding: 15px;
+    text-align: center;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.trip-card h2 {
+    color: #164B38;
+}
+
+.trip-card p {
+    line-height: 1.5;
+}
+
+/* trips table */
+
+.trip-table {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #164B38;
+    padding: 12px;
+}
+
+.trip-table th {
+    background-color: #164B38;
+    color: white;
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: #F4F1DE;
+}
+
+/*mobile layout*/
+
+@media screen and (max-width: 700px) {
+    .trip-container {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-table {
+        overflow-x: auto;
+    }
+
+    .trip-table table {
+        min-width: 550px;
+    }
 }
